@@ -131,7 +131,7 @@ Understanding ownership, memory safety, and building CLI tooling.
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TanDatAlobo/kaiser/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/TanDatAlobo/TanDatAlobo/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
