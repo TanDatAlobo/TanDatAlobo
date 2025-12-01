@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Kaiser
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=TanDatAlobo&label=Profile%20Views&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/TanDatAlobo?style=for-the-badge" />
-  <img src="https://img.shields.io/github/stars/TanDatAlobo?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=kaiser&label=Profile%20Views&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/kaiser?style=for-the-badge" />
+  <img src="https://img.shields.io/github/stars/kaiser?style=for-the-badge" />
 </p>
 
 A backend-focused developer who loves building scalable systems, cloud-native microservices, and high-performance applications.
@@ -92,6 +92,49 @@ Understanding ownership, memory safety, and building CLI tooling.
 ---
 
 ## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kaiser&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaiser&theme=tokyonight" height="160" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiser&layout=compact&theme=tokyonight" height="160" />
+</p>
+
+---
+
+## 🏆 GitHub Trophy
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=kaiser&theme=tokyonight&no-frame=true&margin-w=10" />
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TanDatAlobo&theme=tokyo-night" />
+</p>
+
+---
+
+## ⌨️ Typing Animation
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Backend+Developer;GCP+%7C+NestJS+%7C+Rust;Scalable+Systems+Builder;Cloud-Native+Architecture&center=true&width=500&height=50" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TanDatAlobo/kaiser/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=TanDatAlobo&show_icons=true&theme=tokyonight" height="160" />
